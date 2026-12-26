@@ -139,7 +139,7 @@ enum class Chip(val tag: String, val arch: String, val socs: Map<String, String>
 
     companion object {
         /** Dimensity chips nobody ran this on yet: not offered; a debug build has a button that tries (unsupported()) */
-        private val TRIAL = linkedMapOf("MT6897" to "Dimensity 8300 / 8350", "MT6899" to "Dimensity 8400 / 8450", "MT6985" to "Dimensity 9200 / 9200+")
+        private val TRIAL = linkedMapOf("MT8799" to "MT8799 (unverified)", "MT6897" to "Dimensity 8300 / 8350", "MT6899" to "Dimensity 8400 / 8450", "MT6985" to "Dimensity 9200 / 9200+")
         @Volatile var trial = false
         fun trialName(): String? { val m = Build.SOC_MODEL.uppercase()
             if (!BuildConfig.DEBUG || DIMENSITY.socs.keys.any { m.startsWith(it) }) return null
